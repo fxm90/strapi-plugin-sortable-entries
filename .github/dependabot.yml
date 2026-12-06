@@ -13,7 +13,8 @@ updates:
 
   # npm
   # Security updates only (enabled in Settings → Code security), grouped into a single PR.
-  # `open-pull-requests-limit: 0` disables regular version updates.
+  # `open-pull-requests-limit: 0` disables regular version updates, so `schedule` has no effect
+  # (it is still required by the config schema).
   - package-ecosystem: 'npm'
     directory: '/'
     schedule:
